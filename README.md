@@ -69,11 +69,17 @@ Busco oportunidades desafiadoras onde possa aplicar conhecimentos técnicos e vi
 
 <a href="https://www.credly.com/badges/d2fd0a31-3ef1-4376-b870-e30709c025c9/public_url"><img src="https://images.credly.com/images/d52a2d84-70d9-4613-82a4-b6dfe1d5a06c/linkedin_thumb_blob" alt="Red Hat RH104 - Getting Started with Linux Fundamentals" width="150" align="middle"></a>
 <a href="https://www.credly.com/badges/62d15e1c-468c-43b6-b7e8-2fe6b332e805/public_url"><img src="https://images.credly.com/images/7615dc83-74f0-45ca-a9c0-a01d16dc7bb7/linkedin_thumb_blob" alt="Red Hat RH124 - System Administration I" width="150" align="middle"></a>
-<a href="https://www.credly.com/badges/306cea69-3509-4637-986f-e0a290e540d6/public_url"><img src="https://images.credly.com/images/460cbfec-2cfa-490a-94a1-2aca0fdc4795/linkedin_thumb_blob" alt="Red Hat DO457 - Network Automation with Ansible" width="150" align="middle"></a>
+<a href="https://www.credly.com/badges/8e55a2ae-b994-47ea-add5-e9a63b062d8a/public_url"><img src="https://images.credly.com/images/c9cc1b7d-c70f-4c93-b637-6654d69dcad5/linkedin_thumb_blob" alt="Red Hat RH304 - New Features in Red Hat Enterprise Linux" width="150" align="middle"></a>
 
 <br>
 
+<a href="https://www.credly.com/badges/b87c9854-a14f-477d-99bd-bef39d6bd452/public_url"><img src="https://images.credly.com/images/95fc5da6-97bf-4cad-bd1a-0a33f535b0af/linkedin_thumb_blob" alt="Red Hat AU294 - Linux Automation with Ansible" width="150" align="middle"></a>
+<a href="https://www.credly.com/badges/306cea69-3509-4637-986f-e0a290e540d6/public_url"><img src="https://images.credly.com/images/460cbfec-2cfa-490a-94a1-2aca0fdc4795/linkedin_thumb_blob" alt="Red Hat DO457 - Network Automation with Ansible" width="150" align="middle"></a>
 <a href="https://www.credly.com/badges/782b4c5f-2db7-4dc5-9250-524eae4a076a/public_url"><img src="https://images.credly.com/images/39e44d36-52eb-436c-a4cb-037eb73f6737/linkedin_thumb_blob" alt="Red Hat AU457 - Network Automation with Ansible" width="150" align="middle"></a>
+
+<br>
+
+<a href="https://www.credly.com/badges/1316c912-a90f-4c96-8844-581ec2a13e53/public_url"><img src="https://images.credly.com/images/ad3606e0-ba21-4909-881a-809bdf098cf8/linkedin_thumb_blob" alt="Red Hat CL110 - OpenStack Administration I" width="150" align="middle"></a>
 <a href="https://www.credly.com/badges/a1882d52-2654-4c83-824e-2b929180352d/public_url"><img src="https://images.credly.com/images/6e078a5d-f0ae-45d9-9680-584fc23f1ca5/linkedin_thumb_blob" alt="Red Hat AD141 - Python Programming" width="150" align="middle"></a>
 <a href="https://www.credly.com/badges/69e2f92b-3778-4822-99a8-78f0c65a3f4d/public_url"><img src="https://images.credly.com/images/edf8b467-a4db-4726-8a78-32fd43aac13a/linkedin_thumb_blob" alt="Red Hat AI262F - Introduction to Red Hat OpenShift AI" width="150" align="middle"></a>
 
