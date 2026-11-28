@@ -47,10 +47,12 @@ Busco oportunidades desafiadoras onde possa aplicar conhecimentos técnicos e vi
 <div align="center">
 
 <a href="https://www.credly.com/badges/7ea1ec5c-9597-44eb-8790-aa085898bf7a/public_url"><img src="https://images.credly.com/size/340x340/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator" width="150" align="middle"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.credly.com/badges/4369438c-0ded-4c56-9a8f-babeca5ca97c/public_url"><img src="https://images.credly.com/images/969cb130-43cd-48d4-904c-a74d2070aade/linkedin_thumb_blob" alt="Red Hat DO188 - Introduction to Containers with Podman" width="220" align="middle"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.credly.com/badges/d2fd0a31-3ef1-4376-b870-e30709c025c9/public_url"><img src="https://images.credly.com/images/d52a2d84-70d9-4613-82a4-b6dfe1d5a06c/linkedin_thumb_blob" alt="Red Hat RH104 - Getting Started with Linux Fundamentals" width="220" align="middle"></a>
+&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/4369438c-0ded-4c56-9a8f-babeca5ca97c/public_url"><img src="https://images.credly.com/images/969cb130-43cd-48d4-904c-a74d2070aade/linkedin_thumb_blob" alt="Red Hat DO188 - Introduction to Containers with Podman" width="200" align="middle"></a>
+&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/d2fd0a31-3ef1-4376-b870-e30709c025c9/public_url"><img src="https://images.credly.com/images/d52a2d84-70d9-4613-82a4-b6dfe1d5a06c/linkedin_thumb_blob" alt="Red Hat RH104 - Getting Started with Linux Fundamentals" width="200" align="middle"></a>
+&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/62d15e1c-468c-43b6-b7e8-2fe6b332e805/public_url"><img src="https://images.credly.com/images/7615dc83-74f0-45ca-a9c0-a01d16dc7bb7/linkedin_thumb_blob" alt="Red Hat RH124 - System Administration I" width="200" align="middle"></a>
 
 </div>
 
