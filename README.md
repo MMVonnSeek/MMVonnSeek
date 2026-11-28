@@ -43,6 +43,7 @@ Busco oportunidades desafiadoras onde possa aplicar conhecimentos técnicos e vi
 <img src="https://github.com/MMVonnSeek/MMVonnSeek/blob/main/assets/rainbow-superthin.webp" width="100%" loading="lazy">
 
 ## Certificações e Badges
+
 <div align="center">
 
 <a href="https://www.credly.com/badges/7ea1ec5c-9597-44eb-8790-aa085898bf7a/public_url"><img src="https://images.credly.com/size/340x340/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator" width="150" align="middle"></a>
@@ -56,6 +57,8 @@ Busco oportunidades desafiadoras onde possa aplicar conhecimentos técnicos e vi
 <a href="https://www.credly.com/badges/9c874332-3641-43d1-a2ab-b821898cd6e8/public_url"><img src="https://images.credly.com/images/dc6a9e7e-69bc-44df-8bce-6c7f18587283/linkedin_thumb_blob" alt="Red Hat RH134 - System Administration II" width="200" align="middle"></a>
 &nbsp;&nbsp;
 <a href="https://www.credly.com/badges/4369438c-0ded-4c56-9a8f-babeca5ca97c/public_url"><img src="https://images.credly.com/images/969cb130-43cd-48d4-904c-a74d2070aade/linkedin_thumb_blob" alt="Red Hat DO188 - Introduction to Containers with Podman" width="200" align="middle"></a>
+&nbsp;&nbsp;
+<a href="https://www.credly.com/badges/69e2f92b-3778-4822-99a8-78f0c65a3f4d/public_url"><img src="https://images.credly.com/images/edf8b467-a4db-4726-8a78-32fd43aac13a/linkedin_thumb_blob" alt="Red Hat AI262F - Introduction to Red Hat OpenShift AI" width="200" align="middle"></a>
 
 </div>
 
