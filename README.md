@@ -49,10 +49,10 @@
 <h2>Cursos Red Hat Academy</h2>
  
 <div align="center">
-<a href="https://www.credly.com/badges/9c874332-3641-43d1-a2ab-b821898cd6e8/public_url"><img src="https://images.credly.com/images/dc6a9e7e-69bc-44df-8bce-6c7f18587283/linkedin_thumb_blob" alt="Red Hat RH134 - System Administration II" width="170" align="middle"></a>
-<a href="https://www.credly.com/badges/28d20cef-52ae-4afe-b320-1281f71c61e7/public_url"><img src="https://images.credly.com/images/f6ef7adb-91dd-46dc-ba1e-17ec36b8e375/linkedin_thumb_blob" alt="Red Hat RH294 - Linux Automation with Ansible" width="170" align="middle"></a>
-<a href="https://www.credly.com/badges/acb0019f-752d-4e3e-b531-d9032274ba00/public_url"><img src="https://images.credly.com/images/f2fd5ff9-f073-498f-8aed-dfd62f8315cf/linkedin_thumb_blob" alt="Red Hat DO180 - OpenShift Administration I" width="170" align="middle"></a>
-<a href="https://www.credly.com/badges/4369438c-0ded-4c56-9a8f-babeca5ca97c/public_url"><img src="https://images.credly.com/images/969cb130-43cd-48d4-904c-a74d2070aade/linkedin_thumb_blob" alt="Red Hat DO188 - Introduction to Containers with Podman" width="170" align="middle"></a>
+<a href="https://www.credly.com/badges/9c874332-3641-43d1-a2ab-b821898cd6e8/public_url"><img src="https://images.credly.com/images/dc6a9e7e-69bc-44df-8bce-6c7f18587283/linkedin_thumb_blob" alt="Red Hat RH134 - System Administration II" width="200" align="middle"></a>
+<a href="https://www.credly.com/badges/28d20cef-52ae-4afe-b320-1281f71c61e7/public_url"><img src="https://images.credly.com/images/f6ef7adb-91dd-46dc-ba1e-17ec36b8e375/linkedin_thumb_blob" alt="Red Hat RH294 - Linux Automation with Ansible" width="200" align="middle"></a>
+<a href="https://www.credly.com/badges/acb0019f-752d-4e3e-b531-d9032274ba00/public_url"><img src="https://images.credly.com/images/f2fd5ff9-f073-498f-8aed-dfd62f8315cf/linkedin_thumb_blob" alt="Red Hat DO180 - OpenShift Administration I" width="200" align="middle"></a>
+<a href="https://www.credly.com/badges/4369438c-0ded-4c56-9a8f-babeca5ca97c/public_url"><img src="https://images.credly.com/images/969cb130-43cd-48d4-904c-a74d2070aade/linkedin_thumb_blob" alt="Red Hat DO188 - Introduction to Containers with Podman" width="200" align="middle"></a>
  
 </div>
 <details>
