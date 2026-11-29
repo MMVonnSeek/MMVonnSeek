@@ -65,6 +65,7 @@
 <a href="https://www.credly.com/badges/4369438c-0ded-4c56-9a8f-babeca5ca97c/public_url"><img src="https://images.credly.com/images/969cb130-43cd-48d4-904c-a74d2070aade/linkedin_thumb_blob" alt="Red Hat DO188 - Introduction to Containers with Podman" width="200" align="middle"></a>
  
 </div>
+<br>
 <details>
 <summary><b>Ver os demais cursos Red Hat</b></summary>
 <br>
