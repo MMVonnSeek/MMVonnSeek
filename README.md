@@ -40,11 +40,21 @@
 | **Estudando Atualmente** | <img src="https://skillicons.dev/icons?i=raspberrypi" height="50" alt="Raspberry Pi" /> <img src="https://skillicons.dev/icons?i=redhat" height="50" alt="Red Hat" /> <img src="https://skillicons.dev/icons?i=docker" height="50" alt="Docker" /> <img src="https://skillicons.dev/icons?i=tailwind" height="50" alt="Tailwind" /> |
  
 <img src="https://github.com/MMVonnSeek/MMVonnSeek/blob/main/assets/rainbow-superthin.webp" width="100%" loading="lazy">
+
 <h2>Certificações</h2>
- 
+
 <div align="center">
-<a href="https://www.credly.com/badges/7ea1ec5c-9597-44eb-8790-aa085898bf7a/public_url"><img src="https://images.credly.com/size/340x340/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator" width="140"></a>
- 
+
+<a href="https://www.credly.com/badges/7ea1ec5c-9597-44eb-8790-aa085898bf7a/public_url"><img src="https://images.credly.com/size/340x340/images/e7bf6727-22cf-45d6-ad9c-76ab57c3f11b/image.png" alt="AWS Academy Educator" width="130"></a>
+
+</div>
+
+<h2>Cursos AWS Academy</h2>
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/3165ebf7-1c64-4fe8-82fe-202074b6ea66/public_url"><img src="https://images.credly.com/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/linkedin_thumb_blob" alt="AWS Academy Graduate - Generative AI Foundations" width="260"></a>
+
 </div>
 <h2>Cursos Red Hat Academy</h2>
  
