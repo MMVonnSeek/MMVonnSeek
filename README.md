@@ -53,7 +53,8 @@
 
 <div align="center">
 
-<a href="https://www.credly.com/badges/3165ebf7-1c64-4fe8-82fe-202074b6ea66/public_url"><img src="https://images.credly.com/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/linkedin_thumb_blob" alt="AWS Academy Graduate - Generative AI Foundations" width="260"></a>
+<a href="https://www.credly.com/badges/ccf8b8ac-2c4d-4153-8575-13c5a60623b1/public_url"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob" alt="AWS Academy Graduate - Cloud Foundations" width="260" align="middle"></a>
+<a href="https://www.credly.com/badges/3165ebf7-1c64-4fe8-82fe-202074b6ea66/public_url"><img src="https://images.credly.com/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/linkedin_thumb_blob" alt="AWS Academy Graduate - Generative AI Foundations" width="260" align="middle"></a>
 
 </div>
 <h2>Cursos Red Hat Academy</h2>
